@@ -1,0 +1,16 @@
+body {
+  background-color: #1e2a30;
+}
+
+.bg-dark-custom {
+  background-color: #24353f;
+}
+
+input::placeholder {
+  color: #aaa !important;
+}
+
+input:focus {
+  box-shadow: 0 0 10px #17a2b8;
+  border-color: 17a2b8 !important;
+}
